@@ -1,0 +1,13 @@
+# 忽略所有层级node_modules文件夹
+node_modules/
+# 额外推荐忽略（前端项目标配）
+dist/
+build/
+.env
+npm-debug.log*
+yarn-error.log*
+.vscode/
+.idea/
+.DS_Store
+node_modules
+node_modules
