@@ -17,7 +17,7 @@ const AppContent: React.FC = () => {
     <div style={{ padding: "24px" }}>
       <Card
         title="子应用"
-        style={{ width: 600, margin: "0 auto", backgroundColor: "pink" }}
+        style={{ width: "100%", maxWidth: 600, margin: "0 auto" }}
       >
         <Space
           direction="vertical"
@@ -50,7 +50,7 @@ const AppContent: React.FC = () => {
             style={{
               margin: "20px 0",
               padding: "20px",
-              border: "1px dashed #d9d9d9",
+              border: "1px dashed var(--border)",
               borderRadius: "4px",
             }}
           >
@@ -74,8 +74,8 @@ const AppContent: React.FC = () => {
               style={{
                 marginTop: "20px",
                 padding: "10px",
-                background: "#f6ffed",
-                border: "1px solid #b7eb8f",
+                background: "var(--bg)",
+                border: "1px solid var(--border)",
                 borderRadius: "4px",
               }}
             >

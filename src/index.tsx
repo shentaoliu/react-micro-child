@@ -1,3 +1,4 @@
+import { SkinProvider } from "./theme";
 import "./public-path";
 import React from "react";
 import { createRoot, Root } from "react-dom/client";
@@ -18,9 +19,10 @@ function render() {
     }
     root = createRoot(container);
     root.render(
-      <Provider store={store}>
+      // 在应用根部提供主题，路由切换不会销毁主题状态。
+    <SkinProvider><Provider store={store}>
         <App />
-      </Provider>,
+      </Provider></SkinProvider>,
     );
   }
 }
